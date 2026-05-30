@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "test": "Health endpoint",
+      "ok": true,
+      "detail": {
+        "status": "ok"
+      }
+    },
+    {
+      "test": "Tools endpoint",
+      "ok": true,
+      "detail": [
+        "web_search",
+        "calculator",
+        "summarizer",
+        "send_message"
+      ]
+    },
+    {
+      "test": "Create agent",
+      "ok": true,
+      "detail": {
+        "name": "App Verification Agent",
+        "role": "assistant",
+        "system_prompt": "You are a friendly assistant. Always reply in one short sentence.",
+        "model": "openai/gpt-oss-120b",
+        "tools": [],
+        "channels": [],
+        "memory_enabled": false,
+        "schedule_cron": null,
+        "guardrails": {},
+        "id": "ff9859b7-98f6-49a1-8984-7d8a0285eede",
+        "created_at": "2026-05-26T10:23:33.610224",
+        "updated_at": "2026-05-26T10:23:33.610224"
+      }
+    },
+    {
+      "test": "Get agent by ID",
+      "ok": true,
+      "detail": "App Verification Agent"
+    },
+    {
+      "test": "Agent test (Groq)",
+      "ok": true,
+      "detail": {
+        "response": "The app is working.",
+        "agent_id": "ff9859b7-98f6-49a1-8984-7d8a0285eede"
+      }
+    },
+    {
+      "test": "Agent appears in list",
+      "ok": true,
+      "detail": "Found 9 agents"
+    },
+    {
+      "test": "Frontend UI loads",
+      "ok": true,
+      "detail": "Status 200"
+    }
+  ],
+  "agent_id": "ff9859b7-98f6-49a1-8984-7d8a0285eede",
+  "agent": {
+    "name": "App Verification Agent",
+    "role": "assistant",
+    "system_prompt": "You are a friendly assistant. Always reply in one short sentence.",
+    "model": "openai/gpt-oss-120b",
+    "tools": [],
+    "channels": [],
+    "memory_enabled": false,
+    "schedule_cron": null,
+    "guardrails": {},
+    "id": "ff9859b7-98f6-49a1-8984-7d8a0285eede",
+    "created_at": "2026-05-26T10:23:33.610224",
+    "updated_at": "2026-05-26T10:23:33.610224"
+  }
+}
